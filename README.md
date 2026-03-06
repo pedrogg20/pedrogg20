@@ -6,7 +6,7 @@
 
 Sou graduado em **Design Gráfico** pela **UNAMA (Universidade da Amazônia)** e possuo experiência consolidada como **Auxiliar Administrativo** no Tribunal de Justiça do Estado do Paraná (TJPR). Meu perfil combina a eficiência técnica do setor público com a criatividade visual do design e do audiovisual.
 
-- 🎓 **Formação:** Bacharel em Design Gráfico (UNAMA).
+- 🎓 **Formação:** Graduado em Design Gráfico (UNAMA).
 - 🏛️ **Experiência Profissional:** Atuação administrativa e gestão documental no TJPR.
 - 🛠️ **Softwares:** Adobe Premiere Pro, After Effects, Photoshop e Illustrator.
 - 🚀 **Objetivo:** Aplicar competências em design e organização para soluções criativas e processos eficientes.
